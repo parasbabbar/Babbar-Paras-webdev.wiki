@@ -1,4 +1,4 @@
-![](https://github.com/parasbabbar/Babbar-Paras-webdev/blob/master/Code%20Over%20Flow.png)Welcome to the CodeOver-flow Design Document!!!
+Welcome to the CodeOver-flow Design Document!!!
 
 Class Diagram:
 
