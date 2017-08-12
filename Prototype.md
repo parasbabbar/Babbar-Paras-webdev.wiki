@@ -36,6 +36,14 @@ Login->In Profile Page, click on the search glyphicon on the right side of the f
 
 On Home Page Anonymous user can search the question or read Top 10 featured Questions and He can also see the answers related to that Question!
 
+* Admin can delete the Question
+
+lOGIN-> In Profile Page, click on the search glyphicon on the right side of the footer-> On the Admin Home Page you will see the Question/Answer/Users to review and delete or make admin if necessary!!
+
+Admin- Delete Question/Answer
+Admin- Accept Question/Answer
+
+
 
 
 
