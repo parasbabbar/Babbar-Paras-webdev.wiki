@@ -13,9 +13,9 @@ Questioner
 
 and 2 domain objects-
 
-Post
+Question(Post a Question)
 
-Comment
+Comment(Post a Answer)
 
 It also includes various one-to-many and many-to-many relations between-
 
