@@ -47,16 +47,16 @@ Use Cases:
 
 3. Admin
 
-Add/Delete all Questions added by Questioners
-Add/Delete all Answerers suggested by Answeres
-Provide an Admin Power to the user
-Delete any User/Question/Answer
-See Questions and Answers Posted by any Specific User
+* Add/Delete all Questions added by Questioners
+* Add/Delete all Answerers suggested by Answeres
+* Provide an Admin Power to the user
+* Delete any User/Question/Answer
+* See Questions and Answers Posted by any Specific User
 
 4. Anonymous
 
-Can read top 10 Popular Questions from the homepage
-Can search for the particular Question as well
+* Can read top 10 Popular Questions from the homepage
+* Can search for the particular Question as well
 
 
 
