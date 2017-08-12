@@ -1,6 +1,6 @@
 # CodeOverFlow implements various User to User and User to Domain relations
 
-1. User-User Relations and their Testing Steps
+**1. User-User Relations and their Testing Steps**
 
 * Questioner can follow the Answerer and vice-versa is also true
 
@@ -18,7 +18,7 @@ Login->In Profile Page, click on the search glyphicon on the right side footer->
 
 Login->In Profile Page, click on the search glyphicon on the right side footer-> then on search home page click on the MultipleUsers glyphicon on the right side of the footer->then On Activities Page Click on the Following and then search the Admin user you want to follow/Unfollow and click on that user -> You will see the Activity Page of that specific User -> Click on (Unfollow) tab to unfollow that user
 
-2. User-Domain Object Relationships
+**2. User-Domain Object Relationships**
 
 * Questioner can ask a question:
 
