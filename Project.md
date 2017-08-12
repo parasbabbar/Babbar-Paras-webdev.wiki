@@ -60,8 +60,8 @@ Use Cases:
 
 5. Domain Object to Domain Object relations:
 
-Answers can be added to Questions.
-Answers can be edited from Questions.
+* Answers can be added to Questions.
+* Answers can be edited from Questions.
 
 
 
