@@ -58,6 +58,11 @@ Use Cases:
 * Can read top 10 Popular Questions from the homepage
 * Can search for the particular Question as well
 
+5. Domain Object to Domain Object relations:
+
+Answers can be added to Questions.
+Answers can be edited from Questions.
+
 
 
  
